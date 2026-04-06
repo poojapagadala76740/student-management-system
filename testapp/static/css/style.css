@@ -1,0 +1,24 @@
+body{
+background-color:orange;
+}
+h2 {
+color:red;
+text-align:;
+}
+table {
+margin-left:auto;
+margin-right:auto;
+}
+.add-page{
+background-color:lightblue;
+}
+.update-page{
+background-color:yellow;
+}
+<style>
+.search-box{
+width:250px;
+height:35px;
+padding:5px;
+}
+</style>
